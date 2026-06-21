@@ -1,0 +1,16 @@
+{
+  "storyTitle": "The Lion and the Mouse",
+  "storyContent": "Once upon a time, a mighty lion spared a tiny mouse's life. Later, the lion got trapped in a hunter's net. The little mouse chewed the ropes and set the lion free!",
+  "quizQuestions": [
+    {
+      "questionText": "Who got trapped in the hunter's net?",
+      "options": ["The Mouse", "The Lion", "The Hunter", "The Deer"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "How did the mouse help the lion?",
+      "options": ["By calling friends", "By chewing the ropes", "By scary roaring", "By hiding"],
+      "correctAnswerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "storyTitle": "Peblo and the Magic Tree",
+  "storyContent": "Once upon a time, in a vibrant forest, lived a little bird named Peblo. Peblo loved exploring new places. One sunny morning, Peblo found a glowing magic tree. The tree whispered, 'If you answer my riddles correctly, I will grant you a wish!' Peblo was excited and ready for the challenge.",
+  "quizQuestions": [
+    {
+      "questionText": "What was the name of the little bird?",
+      "options": ["Peblo", "Robin", "Charlie", "Sky"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "What did Peblo find in the forest?",
+      "options": ["A river", "A magic tree", "A golden key", "A hidden cave"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What did the tree promise to grant if Peblo answered correctly?",
+      "options": ["Gold", "A map", "A wish", "Food"],
+      "correctAnswerIndex": 2
+    }
+  ]
+}
